@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --contributor-ai: #9775fa;
+    --contributor-1: #339af0;
+    --contributor-2: #ff922b;
+    --contributor-3: #51cf66;
+    --contributor-4: #f06595;
+    --contributor-5: #fcc419;
+    --contributor-6: #20c997;
+    --contributor-7: #ff6b6b;
+    --contributor-8: #845ef7;
+  }
+
+  body {
+    @apply bg-white text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .contributor-bar {
+    @apply absolute left-0 top-0 bottom-0 w-[3px] rounded-full;
+  }
+}
